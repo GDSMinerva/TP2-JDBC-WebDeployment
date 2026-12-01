@@ -6,7 +6,7 @@
 
 ## How to run
 1. Run `sql/create_db.sql` in PostgreSQL.
-2. Replace `your_password` with your PostgreSQL password in `TestJDBC.java` and `students.jsp`.
+2. Replace `password` with your PostgreSQL password in `TestJDBC.java` and `students.jsp`.
 3. TestJDBC (from the TestJDBC folder):
    javac -cp "lib/postgresql-42.7.15.jar" -d bin src/TestJDBC.java
    java -cp "bin;lib/postgresql-42.7.15.jar" TestJDBC
